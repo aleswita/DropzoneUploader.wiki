@@ -1,1 +1,4 @@
-# DropzoneUploader
+- [Basig usage](https://github.com/aleswita/DropzoneUploader/wiki/Basig-usage)
+- [Bootsrap V4 template](https://github.com/aleswita/DropzoneUploader/wiki/Bootsrap-V4-template)
+- [Part render](https://github.com/aleswita/DropzoneUploader/wiki/Part-render)
+- [Using with nette.ajax.js](https://github.com/aleswita/DropzoneUploader/wiki/Using-with-nette.ajax.js)
