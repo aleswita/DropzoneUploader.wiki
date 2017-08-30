@@ -1,1 +1,0 @@
-# DropzoneUploader Wiki
