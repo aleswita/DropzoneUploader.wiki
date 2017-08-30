@@ -1,1 +1,1 @@
-- [Basic usage](http://example.com)
+# DropzoneUploader Wiki
