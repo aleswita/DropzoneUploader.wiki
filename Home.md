@@ -1,4 +1,55 @@
-- [Basic usage](https://github.com/aleswita/DropzoneUploader/wiki/Basic-usage)
-- [Bootsrap V4 template](https://github.com/aleswita/DropzoneUploader/wiki/Bootsrap-V4-template)
-- [Part render](https://github.com/aleswita/DropzoneUploader/wiki/Part-render)
-- [Using with nette.ajax.js](https://github.com/aleswita/DropzoneUploader/wiki/Using-with-nette.ajax.js)
+## Basic usage
+
+#### Config
+```neon
+extensions:
+	webloader: AlesWita\DropzoneUploader\Extension
+
+dropzoneuploader:
+	dropzoneTemplate: ::constant(AlesWita\DropzoneUploader\Factory::BOOTSTRAP_V4_TEMPLATE)
+	uploadDriver:
+		driver: AlesWita\DropzoneUploader\UploadDriver\Move
+		settings:
+			dir: my_dir
+	settings:
+		maxFilesize: 1mb
+		acceptedFiles:
+			- application/vnd.ms-excel
+			- application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+		addRemoveLinks: true
+	messages:
+		dictDefaultMessage: 'Drag & drop files!'
+```
+
+#### Presenter
+```php
+use AlesWita;
+
+
+final class DropzonePresenter extends Nette\Application\UI\Presenter
+{
+	/** @var AlesWita\DropzoneUploader\Factory @inject */
+	public $dropzoneFactory;
+
+	...
+	...
+
+	/**
+	 * @return AlesWita\DropzoneUploader\DropzoneUploader
+	 */
+	protected function createComponentDropzoneForm(): AlesWita\DropzoneUploader\DropzoneUploader {
+		$uploader = $this->dropzoneFactory->getDropzoneUploader();
+
+		$uploader->onBeginning[] = function (AlesWita\DropzoneUploader\DropzoneUploader $uploader): void {
+			$uploader->setFolder('foo');
+		};
+
+		return $uploader;
+	}
+}
+```
+
+#### Template
+```latte
+{control dropzoneForm}
+```
