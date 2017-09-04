@@ -24,6 +24,7 @@ dropzoneuploader:
 #### Presenter
 ```php
 use AlesWita;
+use Nette;
 
 
 final class DropzonePresenter extends Nette\Application\UI\Presenter
