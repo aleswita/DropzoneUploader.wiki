@@ -37,7 +37,8 @@ final class DropzonePresenter extends Nette\Application\UI\Presenter
 	/**
 	 * @return AlesWita\DropzoneUploader\DropzoneUploader
 	 */
-	protected function createComponentDropzoneForm(): AlesWita\DropzoneUploader\DropzoneUploader {
+	protected function createComponentDropzoneForm(): AlesWita\DropzoneUploader\DropzoneUploader 
+	{
 		$uploader = $this->dropzoneFactory->getDropzoneUploader();
 
 		$uploader->onBeginning[] = function (AlesWita\DropzoneUploader\DropzoneUploader $uploader): void {
