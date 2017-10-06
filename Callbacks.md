@@ -15,6 +15,12 @@ $uploader->onUpload[] = function (AlesWita\DropzoneUploader\DropzoneUploader $up
 ```
 
 #### onDownload
+This callback calls, before file downloading.
+```php
+$uploader->onDownload[] = function (AlesWita\DropzoneUploader\DropzoneUploader $uploader, string $file): void {
+	...
+};
+```
 
 #### onRemove
 This callback calls, when file succesfully removed.
