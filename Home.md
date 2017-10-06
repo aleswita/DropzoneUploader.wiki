@@ -3,9 +3,9 @@
 #### Config
 ```neon
 extensions:
-	webloader: AlesWita\DropzoneUploader\Extension
+	dropzoneUploader: AlesWita\DropzoneUploader\Extension
 
-dropzoneuploader:
+dropzoneUploader:
 	dropzoneTemplate: ::constant(AlesWita\DropzoneUploader\Factory::BOOTSTRAP_V4_TEMPLATE)
 	uploadDriver:
 		driver: AlesWita\DropzoneUploader\UploadDriver\Move
