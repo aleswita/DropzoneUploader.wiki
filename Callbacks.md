@@ -7,6 +7,12 @@ $uploader->onBeginning[] = function (\AlesWita\DropzoneUploader\DropzoneUploader
 ```
 
 #### onUpload
+This callback call, when file succesfully uploaded.
+```php
+$uploader->onUpload[] = function (\AlesWita\DropzoneUploader\DropzoneUploader $uploader, Nette\Http\FileUpload $file): void {
+	...
+};
+```
 
 #### onDownload
 
